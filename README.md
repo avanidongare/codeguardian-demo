@@ -1,4 +1,6 @@
 # Notes service (PR-case base repo)
 
-A small, deliberately clean Flask app. Each PR case in `../cases.yaml` patches it.
-Test data for CodeGuardian AI: never deployed, never executed.
+A small, deliberately clean Flask app. Now with a usage section.
+
+## Usage
+`GET /notes?owner=alice` lists notes.
